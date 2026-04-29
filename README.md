@@ -24,7 +24,7 @@ google-maps-scraper/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/google-maps-scraper.git
+git clone https://github.com/sovereign8209/google-maps-scraper.git
 cd google-maps-scraper
 ```
 
