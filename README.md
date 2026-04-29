@@ -83,11 +83,14 @@ python cli.py show --limit 20 --min-reviews 100
 ---
 
 ### Export to Excel
+Runs as a standalone script — exports all leads from the database to `leads_export.xlsx`:
+ 
 ```bash
-python cli.py export               # saves as leads.xlsx
-python cli.py export dentist_pune  # saves as dentist_pune.xlsx
+python excel_convertor.py
 ```
-
+ 
+Output file is saved in the same `scraper/` folder.
+ 
 ---
 
 ### Delete a lead
