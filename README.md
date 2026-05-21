@@ -10,10 +10,9 @@ Built with **Python**, **Playwright**, **Typer**, and **SQLite**.
 
 ```
 google-maps-scraper/
-├── scraper/
-│   ├── cli.py            # CLI entry point (Typer)
-│   ├── maps_scraper.py   # Playwright scraping logic
-│   └── db.py             # SQLite database layer
+├── cli.py            # CLI entry point (Typer)
+├── maps_scraper.py   # Playwright scraping logic
+├── db.py             # SQLite database layer
 ├── requirements.txt
 └── README.md
 ```
@@ -49,16 +48,16 @@ playwright install chromium
 
 ## 🚀 Usage
 
-All commands are run from the `scraper/` folder:
+All commands are run from the `google-maps-scraper/` folder:
 
 ```bash
-cd scraper
+cd google-maps-scraper
 ```
 
 ### Scrape leads
 ```bash
 python cli.py scrape "dentist" "Mumbai"
-python cli.py scrape "gym" "Pune" --max 50
+python cli.py scrape "gym" "Pune" --max-results 50
 ```
 
 | Argument | Description |

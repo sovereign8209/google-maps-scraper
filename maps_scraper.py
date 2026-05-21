@@ -3,7 +3,7 @@ from db import save_lead, init_db
 
 # ── USER CONFIG ────────────────────────────────
 # Set max number of leads to scrape per query
-def collect_urls(query, max_results=100):  # change 100 to your preferred limit
+def collect_urls(query, max_results):
     results = []
     seen = set()
 
@@ -148,15 +148,14 @@ def enrich_urls(url_data):
 
     return results
 
-def run_pipeline(category, city):
+def run_pipeline(query, max_results):
     print("\n🚀 STARTING PIPELINE\n")
 
      # 🔥 init DB
     init_db()
 
     # Stage 1 → collect URLs
-    query = f"{category} in {city}"
-    urls = collect_urls(query)
+    urls = collect_urls(query, max_results)
     print(f"\n✅ Collected {len(urls)} URLs\n")
 
     # Stage 2 → enrich

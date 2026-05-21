@@ -7,9 +7,9 @@ app = typer.Typer()
 
 # 🔥 SCRAPE COMMAND
 @app.command()
-def scrape(category: str, city: str):
+def scrape(category: str, city: str, max_results: int = 100):
     query = f"{category} in {city}"
-    run_pipeline(category, city)
+    run_pipeline(query , max_results)
 
 
 # 🔥 SHOW COMMAND
